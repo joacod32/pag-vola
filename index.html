@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Arduino - Simulador de Carreras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header></header>
+  <section id="inicio" class="hero">
+    <section class="banner">
+    <h1>Proyecto Arduino - Simulador de Carreras</h1>
+    <p>Un simulador inspirado en Assetto Corsa con hardware propio y registro de tiempos de vuelta.</p>
+  </section>
+
+  <section id="componentes" class="section">
+    <h2>Componentes del Proyecto</h2>
+    <div class="gallery">
+      <div class="card">
+        <img src="imagenes/arduino leonardo 1.jpg" alt="Arduino Leonardo">
+        <p>Arduino Leonardo – Control principal del simulador.</p>
+      </div>
+        <div class="card">
+        <img src="imagenes/encoder arduino.jpg" alt="Encoder"width="50">
+        <p>encoder</p>
+      </div>
+      <div class="card">
+        <img src="imagenes/pantalla lcd.jpg" alt="Pantalla/televisor">
+        <p>Monitor/pantalla 44 pulgadas utilizada como pantalla de juego</p>
+      </div>
+    </div>
+  </section>
+
+<section id="galeria" class="section">
+  <h2>Galería del Proyecto</h2>
+  <div class="gallery">
+    <img src="imagenes/construccion 1.jpg" alt="Etapa de construcción" width="50px">
+    <img src="imagenes/construccion 2.jpg" alt="Etapa de construcción" width="50px">
+    <img src="imagenes/construccion 3.jpg" alt="Etapa de construcción" width="50px">
+    <img src="img/pruebas.jpg" alt="Pruebas iniciales">
+    <img src="img/final.jpg" alt="Resultado final">
+  </div>
+</section>
+
+
+  <section id="resultados" class="section">
+    <h2>Registro de Vueltas</h2>
+    <p>Ingresá tus 3 tiempos de vuelta (en segundos) y guardá tu mejor tiempo.</p>
+
+    <div class="laps">
+      <input type="text" id="lap1" placeholder="Vuelta 1">
+      <input type="text" id="lap2" placeholder="Vuelta 2">
+      <input type="text" id="lap3" placeholder="Vuelta 3">
+    </div>
+
+    <button id="saveTimes">Guardar Mejor Tiempo</button>
+    <button id="resetTimes" class="reset-btn">Restablecer Tabla</button>
+        <p>Pantalla LCD para mostrar datos en tiempo real.</p>
+
+    <div id="bestTime" class="best-time">
+      <h3>Mejor Tiempo:</h3>
+      <p id="bestTimeValue">--</p>
+    </div>
+
+    <div id="allTimesSection">
+      <h3>Ranking de Tiempos Registrados:</h3>
+      <table id="allTimesTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Rol</th>
+            <th>Tiempo (s)</th>
+          </tr>
+        </thead>
+        <tbody id="allTimesBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="contacto" class="section">
+    <h2>Contacto</h2>
+    <p>Autores del proyecto:</p>
+    <p><strong>GARRIDO Nazareno - DUEÑAS Joaquin - PODEROSO Agustin - PERALTA Thiago - GARCIA Bautista</strong></p>
+    <p>Escuela Técnica Nº 5 - Proyecto Integrador 5°5ta</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Proyecto Simulador Assetto Corsa - Hecho con Arduino y pasión por el automovilismo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

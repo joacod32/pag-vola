@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #0a0a0a;
+  color: #eee;
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: #111;
+  height: 10px;
+  border-bottom: 2px solid #e50914;
+}
+
+.hero {
+  background: url('img/asseto_3.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 120px 20px;
+  border-bottom: 3px solid #e50914;
+}
+
+.hero h1 {
+  font-size: 2.6em;
+  color: #e50914;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px rgba(229, 9, 20, 0.6);
+}
+
+.hero p {
+  font-size: 1.2em;
+  color: #ccc;
+}
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  color: #e50914;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.gallery img, .card img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+.card {
+  background-color: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.laps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.laps input {
+  width: 120px;
+  padding: 10px;
+  border: 2px solid #e50914;
+  border-radius: 8px;
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  font-size: 1em;
+}
+
+button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1em;
+}
+
+button:hover {
+  background-color: #b0060f;
+}
+
+.reset-btn {
+  margin-top: 10px;
+  background: #555;
+}
+
+.best-time {
+  margin-top: 20px;
+  font-size: 1.3em;
+  color: #0f0;
+}
+
+/* TABLA DE TODOS LOS TIEMPOS */
+#allTimesSection {
+  margin-top: 20px;
+}
+
+#allTimesTable {
+  margin: 15px auto;
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 600px;
+}
+
+#allTimesTable th, #allTimesTable td {
+  border: 1px solid #e50914;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+#allTimesTable th {
+  background-color: #e50914;
+  color: #fff;
+}
+
+#allTimesTable tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+#contacto p {
+  margin: 5px 0;
+  font-size: 1em;
+  color: #ccc;
+}
+
+footer {
+  background-color: #111;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #e50914;
+  font-size: 0.9em;
+}
+
+/* ---------- FORMULARIO EMERGENTE (estilo del sitio) ---------- */
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.form-popup {
+  background: #111;
+  border: 2px solid rgba(229,9,20,0.9);
+  padding: 20px;
+  border-radius: 12px;
+  width: 340px;
+  max-width: 90%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.form-popup h3 {
+  color: #e50914;
+  margin-bottom: 12px;
+}
+
+.form-popup input[type="text"],
+.form-popup select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 2px solid #333;
+  background: #0f0f0f;
+  color: #eee;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.form-popup .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.form-popup button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.95em;
+}
+
+.form-popup button.cancel {
+  background: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    padding: 90px 15px;
+  }
+
+  .hero h1 {
+    font-size: 1.8em;
+  }
+
+  .hero p {
+    font-size: 1em;
+  }
+
+  .section {
+    padding: 40px 15px;
+  }
+
+  .laps input {
+    width: 100px;
+  }
+
+  button {
+    width: 80%;
+    max-width: 300px;
+  }
+
+  #allTimesTable {
+    width: 100%;
+  }
+
+  .form-popup {
+    width: 92%;
+  }
+}
+.banner {
+  background-image: url("imagenes/asseto_3.jpg"); /* Cambiá por el nombre real de tu archivo */
+  background-size: cover;        /* La imagen ocupa todo el banner */
+  background-position: center;   /* Centra la imagen */
+  background-repeat: no-repeat;  /* No repite la imagen */
+  height: 300px;                 /* Altura del banner */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;       /* Centra verticalmente el texto */
+  align-items: center;           /* Centra horizontalmente el texto */
+  color: white;
+  text-align: center;
+  font-family: 'Orbitron', sans-serif;
+  border: 2px solid red;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+  margin: 20px auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+
+.banner h1 {
+  font-size: 2.8em;
+  color: #ff1e1e;
+  text-shadow: 2px 2px 8px black;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.2em;
+  color: #e0e0e0;
+  text-shadow: 1px 1px 5px black;
+  margin: 0;
+} 
+.gallery img {
+  width: 100%;           /* Ocupa todo el ancho de su contenedor */
+  max-width: 250px;      /* Máximo ancho de cada imagen */
+  height: auto;          /* Mantiene proporción */
+  border-radius: 10px;   /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3); /* Sombra opcional */
+  object-fit: cover;     /* Ajusta la imagen al tamaño sin deformar */
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  justify-items: center; /* Centra cada imagen en su celda */
+  margin-top: 30px;
+}
